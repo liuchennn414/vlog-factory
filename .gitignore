@@ -221,3 +221,32 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+eval "$(ssh-agent -s)"
+eval "$(ssh-agent -s)".pub
+
+.DS_Store
+.idea
+*.tfstate
+*.tfstate.*
+**.terraform
+**.terraform.lock.*
+**google_credentials.json
+**logs/
+**.env
+**__pycache__/
+.history
+**/ny_taxi_postgres_data/*
+serving_dir
+.ipynb_checkpoints/
+
+# Local course environments and generated media evidence
+.DEV/
+.venv/
+runs/
+
+eval "$(ssh-agent -s)"
+eval "$(ssh-agent -s)".pub
+
+notes.md
