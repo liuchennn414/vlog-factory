@@ -1,7 +1,7 @@
 [project]
 name = "vlog-factory"
 version = "0.1.0"
-description = "Add your description here"
+description = "Turn CSV scene records into an illustrated, narrated animal vlog on Nebius GPU Jobs"
 readme = "README.md"
 authors = [
     { name = "liuchennn414", email = "liuchennn1414@gmail.com" }
@@ -12,6 +12,7 @@ dependencies = [
     "ipykernel>=7.4.0",
     "jupyterlab>=4.7.0",
     "mcp>=2.4.1",
+    "mlflow>=3.19.0",
     "nebius-serverless>=0.4.0",
     "openai>=3.77.0",
     "pillow>=13.0.0",
@@ -26,8 +27,23 @@ dependencies = [
 ]
 
 [project.scripts]
-vlog-factory = "vlog_factory:main"
+vlog-factory = "vlog_factory.cli:app"
 
 [build-system]
 requires = ["uv_build>=0.13.10,<0.14.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

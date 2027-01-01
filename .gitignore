@@ -250,3 +250,6 @@ eval "$(ssh-agent -s)"
 eval "$(ssh-agent -s)".pub
 
 notes.md
+
+tutorial/
+plan/
